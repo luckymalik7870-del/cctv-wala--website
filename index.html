@@ -1,46 +1,209 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rehan CCTV Camera | Smart Security Solutions</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>AK CCTV | Premium Security Solutions</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Inter',sans-serif;
-scroll-behavior:smooth;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-background:#080f1c;
-color:white;
+ font-family:Arial,sans-serif;
+ background:#080808;color:white;
 }
-
 header{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:22px 8%;
-background:#0d192a;
-position:sticky;
-top:0;
-z-index:1000;
+ padding:20px 8%;display:flex;
+ justify-content:space-between;align-items:center;
+ background:#111;border-bottom:1px solid #b58a35;
 }
+.logo{font-size:28px;font-weight:bold;color:#e3b64f}
+nav a{color:white;text-decoration:none;margin-left:20px}
 
-.logo{
-font-size:23px;
-font-weight:800;
-color:#28c5f5;
+.hero{
+ min-height:540px;display:flex;align-items:center;
+ padding:70px 8%;
+ background:linear-gradient(90deg,#000 20%,#0008),
+ url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=1600')
+ center/cover;
 }
+.hero h1{font-size:50px;margin-bottom:20px}
+.hero h1 span{color:#e3b64f}
+.hero p{color:#ddd;line-height:1.8;margin-bottom:25px}
+.btn{
+ display:inline-block;background:linear-gradient(45deg,#a87920,#ffdf80);
+ color:#000;padding:14px 25px;border-radius:5px;
+ text-decoration:none;font-weight:bold;
+}
+section{padding:70px 8%;text-align:center}
+h2{font-size:34px;margin-bottom:35px}
+h2 span{color:#e3b64f}
 
-nav a{
-color:white;
-text-decoration:none;
-margin-left:25px;
-font-size:14px;
-font-weight:600…
+.products{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:25px;
+}
+.card{
+ background:#171717;padding:18px;border-radius:12px;
+ border:1px solid #a8792044;
+}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:8px}
+.card h3{margin:15px 0;color:#e3b64f}
+.card p{color:#bbb;line-height:1.6}
+
+/* PREMIUM SERVICES BACKGROUND */
+.services{
+ position:relative;
+ overflow:hidden;
+ background:
+ linear-gradient(135deg,#050505,#19140b,#080808);
+ border-top:1px solid #b58a35;
+ border-bottom:1px solid #b58a35;
+}
+.services:before{
+ content:"";
+ position:absolute;
+ width:350px;height:350px;
+ background:#d6aa45;
+ filter:blur(150px);
+ opacity:.13;
+ top:-100px;left:-100px;
+ pointer-events:none;
+}
+.services h2,.service-grid{
+ position:relative;
+}
+.service-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:25px;
+}
+.service{
+ background:linear-gradient(145deg,#222,#100e09);
+ padding:35px 20px;
+ border:1px solid #b58a3570;
+ border-radius:14px;
+ box-shadow:0 8px 25px #0008;
+ transition:.3s;
+}
+.service:hover{
+ transform:translateY(-8px);
+ border-color:#e3b64f;
+ box-shadow:0 10px 30px #d6aa4530;
+}
+.service .symbol{
+ font-size:40px;margin-bottom:18px;
+}
+.service h3{color:#e3b64f;margin-bottom:14px}
+.service p{color:#ccc;line-height:1.7}
+
+.contact p{margin:17px;color:#ddd}
+.contact{background:#0b0b0b}
+footer{
+ background:#111;text-align:center;
+ padding:25px;color:#aaa;
+ border-top:1px solid #333;
+}
+.whatsapp{
+ position:fixed;right:20px;bottom:20px;
+ background:#25d366;color:white;
+ padding:15px 20px;border-radius:40px;
+ text-decoration:none;font-weight:bold;
+ z-index:99;
+}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:0 6px;font-size:12px}
+ .hero h1{font-size:36px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">AK CCTV</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div>
+  <h1>YOUR SECURITY<br><span>OUR PRIORITY</span></h1>
+  <p>Premium CCTV Camera, Security Systems & Professional Installation.</p>
+  <a class="btn" href="#contact">GET A FREE QUOTE</a>
+ </div>
+</div>
+
+<section id="products">
+ <h2>OUR <span>PRODUCTS</span></h2>
+ <div class="products">
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=500">
+   <h3>HD CCTV Camera</h3>
+   <p>High-quality surveillance cameras for home and office.</p>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500">
+   <h3>IP Camera</h3>
+   <p>Smart IP camera security solutions.</p>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8f?w=500">
+   <h3>DVR / NVR System</h3>
+   <p>Advanced video recording and monitoring systems.</p>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <h2>OUR <span>PREMIUM SERVICES</span></h2>
+ <div class="service-grid">
+  <div class="service">
+   <div class="symbol">📹</div>
+   <h3>CCTV Installation</h3>
+   <p>Professional CCTV camera installation for homes, shops and offices.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">🔧</div>
+   <h3>Repair & Maintenance</h3>
+   <p>Reliable CCTV repair, servicing and maintenance solutions.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">📱</div>
+   <h3>Remote Monitoring</h3>
+   <p>Monitor your home and business from anywhere using your mobile.</p>
+  </div>
+  <div class="service">
+   <div class="symbol">🛡️</div>
+   <h3>Security Solutions</h3>
+   <p>Complete security solutions for your home and business.</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2>CONTACT <span>US</span></h2>
+ <p>AK CCTV - Premium Security Solutions</p>
+ <p>📞 Phone: 7420942306</p>
+ <p>📍 Location: Chopdar Balia, Barkagaon</p>
+ <a class="btn" href="https://wa.me/917420942306">
+ CONTACT ON WHATSAPP
+ </a>
+</section>
+
+<footer>
+ © 2026 AK CCTV. All Rights Reserved.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917420942306">
+ WhatsApp Us
+</a>
+
+</body>
+</html>
