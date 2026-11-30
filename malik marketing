@@ -1,0 +1,181 @@
+
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malik Marketing | Grow Your Business</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">MALIK<span> MARKETING.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="orange">WELCOME TO MALIK MARKETING</p>
+    <h1>Grow Your Business<br>With <span>Digital Marketing.</span></h1>
+    <p>We help businesses grow online with powerful digital marketing strategies, creative designs and professional websites.</p>
+    <a href="contact.html" class="btn">Let's Work Together →</a>
+  </div>
+</section>
+
+<section class="services">
+  <p class="orange">WHAT WE DO</p>
+  <h2>Our Digital Services</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>01. SEO Services</h3>
+      <p>Improve your Google rankings and attract more organic visitors to your website.</p>
+    </div>
+    <div class="card">
+      <h3>02. Social Media Marketing</h3>
+      <p>Grow your brand through Facebook, Instagram and social media strategies.</p>
+    </div>
+    <div class="card">
+      <h3>03. Web Development</h3>
+      <p>Get modern, responsive and professional websites for your business.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Ready to Grow Your Business?</h2>
+  <p>Let's build your digital success together.</p>
+  <a href="contact.html" class="btn">Contact Us</a>
+</section>
+
+<footer>© 2026 Malik Marketing. All Rights Reserved.</footer>
+
+</body>
+</html>
+
+
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Malik Marketing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">MALIK<span> MARKETING.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <p class="orange">WHO WE ARE</p>
+  <h1>About <span>Malik Marketing</span></h1>
+  <p>Your Partner in Digital Growth.</p>
+</section>
+
+<section class="about">
+  <h2>We Help Businesses Grow Online</h2>
+  <p>Malik Marketing is a digital marketing brand focused on helping businesses build a strong online presence.</p>
+  <p>Our goal is to provide effective SEO, Social Media Marketing and Web Development services to help businesses reach more customers.</p>
+</section>
+
+<section class="services">
+  <h2>Why Choose Us?</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Creative Strategy</h3>
+      <p>Smart ideas to grow your business online.</p>
+    </div>
+    <div class="card">
+      <h3>Quality Work</h3>
+      <p>Professional services with attention to detail.</p>
+    </div>
+    <div class="card">
+      <h3>Business Growth</h3>
+      <p>Focused on your online visibility and growth.</p>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Malik Marketing. All Rights Reserved.</footer>
+
+</body>
+</html>
+
+
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Malik Marketing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">MALIK<span> MARKETING.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <p class="orange">GET IN TOUCH</p>
+  <h1>Let's Work <span>Together.</span></h1>
+  <p>Have a project? Let's discuss your business growth.</p>
+</section>
+
+<section class="contact">
+  <h2>Contact Malik Marketing</h2>
+  <form id="contactForm">
+    <input id="name" type="text" placeholder="Your Name" required>
+    <input id="email" type="email" placeholder="Your Email" required>
+    <input id="phone" type="tel" placeholder="Your Phone Number">
+    <textarea id="message" placeholder="Tell us about your project" required></textarea>
+    <button class="btn" type="submit">Send Message →</button>
+  </form>
+  <p class="orange">Connect with Malik Marketing</p>
+  <p>WhatsApp: Add your number</p>
+  <p>Email: Add your email address</p>
+</section>
+
+<footer>© 2026 Malik Marketing. All Rights Reserved.</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const phone = document.getElementById("phone").value;
+  const message = document.getElementById("message").value;
+
+  const text = `New Enquiry\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nMessage: ${message}`;
+
+  const whatsappNumber = "91XXXXXXXXXX";
+
+  window.open(
+    "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(text),
+    "_blank"
+  );
+});
+</script>
+
+</body>
+</html>

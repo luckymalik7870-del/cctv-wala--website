@@ -1,0 +1,189 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0b0b;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: white;
+  font-size: 21px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.logo span, .orange, h1 span {
+  color: #ff7800;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  color: #ff7800;
+}
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background: radial-gradient(circle at 85% 50%, #3a1b08, #0b0b0b 55%);
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1, .page-hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  color: #bbb;
+  max-width: 550px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 5px;
+  background: #ff7800;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: white;
+}
+
+.services, .about, .contact {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+h2 {
+  font-size: 34px;
+  margin: 12px 0 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: #171717;
+  border: 1px solid #333;
+  padding: 30px;
+  border-radius: 12px;
+  flex: 1 1 230px;
+  max-width: 340px;
+  text-align: left;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #ff7800;
+}
+
+.card h3 {
+  color: #ff7800;
+  margin-bottom: 12px;
+}
+
+.card p, .about p {
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+.cta {
+  background: #241307;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.page-hero {
+  padding: 100px 20px;
+  text-align: center;
+  background: radial-gradient(circle, #351905, #0b0b0b 65%);
+}
+
+.contact form {
+  max-width: 550px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 15px;
+  background: #171717;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+footer {
+  background: #111;
+  text-align: center;
+  padding: 25px;
+  color: #999;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+
+  .hero {
+    min-height: 500px;
+    padding: 50px 7%;
+  }
+}
