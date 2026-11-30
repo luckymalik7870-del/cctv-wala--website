@@ -1,46 +1,162 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rehan CCTV Camera | Smart Security Solutions</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>AK CCTV | Premium Security Solutions</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Inter',sans-serif;
-scroll-behavior:smooth;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-background:#080f1c;
-color:white;
+  font-family:Arial,sans-serif;
+  background:#080808;color:white;
 }
-
 header{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:22px 8%;
-background:#0d192a;
-position:sticky;
-top:0;
-z-index:1000;
+  padding:20px 8%;
+  display:flex;justify-content:space-between;
+  align-items:center;background:#111;
 }
-
-.logo{
-font-size:23px;
-font-weight:800;
-color:#28c5f5;
+.logo{font-size:27px;font-weight:bold;color:#d6aa45}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{
+  min-height:540px;display:flex;align-items:center;
+  padding:70px 8%;
+  background:linear-gradient(90deg,#000 25%,#0008),
+  url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=1600')
+  center/cover;
 }
+.hero h1{font-size:50px;margin-bottom:20px}
+.hero h1 span{color:#d6aa45}
+.hero p{color:#ddd;line-height:1.7;margin-bottom:25px}
+.btn{
+  display:inline-block;background:#d6aa45;color:#000;
+  padding:14px 25px;border-radius:5px;
+  text-decoration:none;font-weight:bold;
+}
+section{padding:70px 8%;text-align:center}
+h2{font-size:32px;margin-bottom:35px}
+h2 span{color:#d6aa45}
+.products{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.card{
+  background:#171717;padding:18px;border-radius:10px;
+  border:1px solid #333;
+}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:7px}
+.card h3{margin:15px 0;color:#d6aa45}
+.card p{color:#bbb;line-height:1.5}
+.services{
+  background:#111;
+}
+.service-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+ gap:20px;
+}
+.service{
+ background:#1b1b1b;padding:30px;border-radius:10px;
+}
+.service h3{color:#d6aa45;margin-bottom:12px}
+.contact p{margin:15px}
+footer{
+ background:#111;text-align:center;padding:25px;color:#aaa;
+}
+.whatsapp{
+ position:fixed;right:20px;bottom:20px;
+ background:#25d366;color:white;
+ padding:15px 20px;border-radius:40px;
+ text-decoration:none;font-weight:bold;
+}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:0 7px;font-size:13px}
+ .hero h1{font-size:36px}
+}
+</style>
+</head>
 
-nav a{
-color:white;
-text-decoration:none;
-margin-left:25px;
-font-size:14px;
-font-weight:600…
+<body>
+
+<header>
+ <div class="logo">AK CCTV</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div>
+  <h1>YOUR SECURITY<br><span>OUR PRIORITY</span></h1>
+  <p>Premium CCTV Camera, Security Systems & Professional Installation.</p>
+  <a class="btn" href="#contact">GET A FREE QUOTE</a>
+ </div>
+</div>
+
+<section id="products">
+ <h2>OUR <span>PRODUCTS</span></h2>
+ <div class="products">
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=500">
+   <h3>HD CCTV Camera</h3>
+   <p>High-quality surveillance cameras for home and office.</p>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500">
+   <h3>IP Camera</h3>
+   <p>Smart IP camera security solutions.</p>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1551703599-6b3e8379aa8f?w=500">
+   <h3>DVR / NVR System</h3>
+   <p>Advanced video recording and monitoring systems.</p>
+  </div>
+
+ </div>
+</section>
+
+<section class="services" id="services">
+ <h2>OUR <span>SERVICES</span></h2>
+ <div class="service-grid">
+  <div class="service">
+   <h3>📹 CCTV Installation</h3>
+   <p>Professional camera installation.</p>
+  </div>
+  <div class="service">
+   <h3>🔧 Repair & Maintenance</h3>
+   <p>Reliable CCTV repair and maintenance.</p>
+  </div>
+  <div class="service">
+   <h3>📱 Remote Monitoring</h3>
+   <p>Monitor your property from anywhere.</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2>CONTACT <span>US</span></h2>
+ <p>AK CCTV - Premium Security Solutions</p>
+ <p>📞 Phone: +91 00000 00000</p>
+ <p>📍 Location: Your City, India</p>
+ <a class="btn" href="https://wa.me/910000000000">
+  CONTACT ON WHATSAPP
+ </a>
+</section>
+
+<footer>
+ © 2026 AK CCTV. All Rights Reserved.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/910000000000">
+ WhatsApp Us
+</a>
+
+</body>
+</html>
